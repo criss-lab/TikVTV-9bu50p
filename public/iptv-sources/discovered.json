@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:59:43.788815+00:00",
+  "generatedAt": "2026-12-10T03:40:43.765156+00:00",
   "policy": "Only status=enabled feeds are consumed by clients. Newly discovered feeds remain review_required; HTTP reachability is not proof of distribution rights or continuous playback.",
-  "searchedRepositories": 94,
+  "searchedRepositories": 95,
   "enabledSources": 2,
   "reviewRequiredSources": 16,
   "sources": [
@@ -13,7 +13,7 @@
       "status": "enabled",
       "playlistEntries": 2190,
       "sourceType": "curated",
-      "checkedAt": "2026-12-09T11:59:26.175267+00:00"
+      "checkedAt": "2026-12-10T03:40:25.640119+00:00"
     },
     {
       "id": "guovin-api",
@@ -22,7 +22,7 @@
       "status": "enabled",
       "playlistEntries": 1619,
       "sourceType": "curated",
-      "checkedAt": "2026-12-09T11:59:26.405961+00:00"
+      "checkedAt": "2026-12-10T03:40:25.904605+00:00"
     },
     {
       "id": "shovo-public",
@@ -31,7 +31,7 @@
       "status": "review_required",
       "playlistEntries": 0,
       "sourceType": "curated",
-      "checkedAt": "2026-12-09T11:59:26.563600+00:00"
+      "checkedAt": "2026-12-10T03:40:26.244604+00:00"
     },
     {
       "id": "gh-iptv-org-iptv-0",
@@ -40,9 +40,9 @@
       "status": "review_required",
       "playlistEntries": 1,
       "sourceType": "discovered",
-      "stars": 146262,
+      "stars": 146324,
       "license": "Unlicense",
-      "checkedAt": "2026-12-09T11:59:27.161992+00:00"
+      "checkedAt": "2026-12-10T03:40:26.844149+00:00"
     },
     {
       "id": "gh-iptv-org-iptv-1",
@@ -51,9 +51,9 @@
       "status": "review_required",
       "playlistEntries": 51,
       "sourceType": "discovered",
-      "stars": 146262,
+      "stars": 146324,
       "license": "Unlicense",
-      "checkedAt": "2026-12-09T11:59:27.341584+00:00"
+      "checkedAt": "2026-12-10T03:40:27.038582+00:00"
     },
     {
       "id": "gh-4gray-iptvnator-0",
@@ -62,9 +62,9 @@
       "status": "review_required",
       "playlistEntries": 1,
       "sourceType": "discovered",
-      "stars": 7980,
+      "stars": 7985,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:28.237167+00:00"
+      "checkedAt": "2026-12-10T03:40:28.699958+00:00"
     },
     {
       "id": "gh-4gray-iptvnator-1",
@@ -73,9 +73,9 @@
       "status": "review_required",
       "playlistEntries": 4,
       "sourceType": "discovered",
-      "stars": 7980,
+      "stars": 7985,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:28.392769+00:00"
+      "checkedAt": "2026-12-10T03:40:28.872981+00:00"
     },
     {
       "id": "gh-akiralereal-iptv-0",
@@ -84,9 +84,9 @@
       "status": "review_required",
       "playlistEntries": 42,
       "sourceType": "discovered",
-      "stars": 3232,
+      "stars": 3245,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-09T11:59:29.057020+00:00"
+      "checkedAt": "2026-12-10T03:40:29.800498+00:00"
     },
     {
       "id": "gh-akiralereal-iptv-1",
@@ -95,9 +95,9 @@
       "status": "review_required",
       "playlistEntries": 23,
       "sourceType": "discovered",
-      "stars": 3232,
+      "stars": 3245,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-09T11:59:29.206609+00:00"
+      "checkedAt": "2026-12-10T03:40:29.949751+00:00"
     },
     {
       "id": "gh-qwerttvv-eijing---0",
@@ -108,7 +108,7 @@
       "sourceType": "discovered",
       "stars": 2329,
       "license": "CC0-1.0",
-      "checkedAt": "2026-12-09T11:59:29.813703+00:00"
+      "checkedAt": "2026-12-10T03:40:30.494452+00:00"
     },
     {
       "id": "gh-qwerttvv-eijing---1",
@@ -119,7 +119,7 @@
       "sourceType": "discovered",
       "stars": 2329,
       "license": "CC0-1.0",
-      "checkedAt": "2026-12-09T11:59:30.001548+00:00"
+      "checkedAt": "2026-12-10T03:40:30.669745+00:00"
     },
     {
       "id": "gh--igaras-bundle-0",
@@ -130,7 +130,7 @@
       "sourceType": "discovered",
       "stars": 1050,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-09T11:59:30.887559+00:00"
+      "checkedAt": "2026-12-10T03:40:31.489964+00:00"
     },
     {
       "id": "gh-wuwentao-bj-unicom-iptv-0",
@@ -141,7 +141,7 @@
       "sourceType": "discovered",
       "stars": 724,
       "license": null,
-      "checkedAt": "2026-12-09T11:59:33.968214+00:00"
+      "checkedAt": "2026-12-10T03:40:34.412335+00:00"
     },
     {
       "id": "gh--3--1",
@@ -150,9 +150,9 @@
       "status": "review_required",
       "playlistEntries": 546,
       "sourceType": "discovered",
-      "stars": 689,
+      "stars": 690,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:35.567619+00:00"
+      "checkedAt": "2026-12-10T03:40:35.991866+00:00"
     },
     {
       "id": "gh-euzu-tuliprox-0",
@@ -163,7 +163,7 @@
       "sourceType": "discovered",
       "stars": 612,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:38.261126+00:00"
+      "checkedAt": "2026-12-10T03:40:38.724613+00:00"
     },
     {
       "id": "gh-euzu-tuliprox-1",
@@ -174,7 +174,7 @@
       "sourceType": "discovered",
       "stars": 612,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:38.430215+00:00"
+      "checkedAt": "2026-12-10T03:40:38.891112+00:00"
     },
     {
       "id": "gh---1",
@@ -183,20 +183,20 @@
       "status": "review_required",
       "playlistEntries": 2667,
       "sourceType": "discovered",
-      "stars": 595,
+      "stars": 596,
       "license": "MIT",
-      "checkedAt": "2026-12-09T11:59:40.551178+00:00"
+      "checkedAt": "2026-12-10T03:40:40.590291+00:00"
     },
     {
       "id": "gh-m3u8-xtream-m3u8-xtream-playlist-0",
       "url": "https://iptv-org.github.io/iptv/categories/entertainment.m3u",
       "repository": "m3u8-xtream/m3u8-xtream-playlist",
       "status": "review_required",
-      "playlistEntries": 901,
+      "playlistEntries": 891,
       "sourceType": "discovered",
       "stars": 592,
       "license": "Unlicense",
-      "checkedAt": "2026-12-09T11:59:41.428455+00:00"
+      "checkedAt": "2026-12-10T03:40:41.381301+00:00"
     }
   ]
 }
